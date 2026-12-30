@@ -1,0 +1,8 @@
+external_id,customer_name,email,phone,address,city,state,postal_code,country,status
+CUST-1001,Asha Rao,asha.rao@example.com,9876543210,12 Lake Road,Bengaluru,Karnataka,560001,India,Active
+CUST-1002,Rahul Sharma,rahul.sharma@example.com,9123456780,44 MG Road,Chennai,Tamil Nadu,600001,India,Active
+CUST-1003,Priya Nair,priya.nair@example.com,9988776655,8 Park Street,Kochi,Kerala,682001,India,Active
+CUST-1004,Arun Kumar,arun.kumar@example.com,9000012345,21 Main Road,Hyderabad,Telangana,500001,India,Active
+CUST-1005,Meera Das,meera.das@example.com,9111122222,5 Green Avenue,Pune,Maharashtra,411001,India,Active
+CUST-1006,Rahul Sharma,rahul.sharma@example.com,9123456780,44 MG Road,Chennai,Tamil Nadu,600001,India,Active
+CUST-1007,Kiran Reddy,,9000099999,17 Temple Road,Vijayawada,Andhra Pradesh,520001,India,Active
